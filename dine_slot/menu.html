@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+        <!--Responsive navbar-->
+    <div class="navbarposition">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand navbar_logo" href="index.html">
+                <img class="navlogoimg" src="images/logo.png"> 
+                <h6>DINE <span class="theme_colouredtext">SLOT</span></h6>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item">
+                    <a class="nav-link" aria-current="page" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About Us</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="menu.html">Menu</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="reservation.html">Reservation</a>
+                </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="myaccount.html">My Account</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        <input class="nav-link" type="search" id="searchbar" 
+                        placeholder="Search" class="searchbar">
+                        <img src="images/Vector-1.png" class="searchimg">
+                    </a>
+                    <ul class="dropdown-menu dropdownbg " aria-labelledby="navbarDropdown">
+                        <li class="dropdown-item" >Search for Food here</li>
+                        <li><a class="dropdown-item" href="index.html">Chicken Briyani</a></li>
+                        <li><a class="dropdown-item" href="index.html">Mutton Briyani</a></li>
+                        <li><a class="dropdown-item" href="index.html">Burger</a></li>                     
+                    </ul>
+                    </li>        
+            </ul>
+            <a class="nav-link" href="#" >
+                <img src="images/Vector.png" onclick="openModal()" alt="account logo">
+            </a>
+            </div>
+        </div>   
+        </nav>
+    </div>
+    
+    <div id="myModal" class="modal">
+    <div class="modalcontent modalflex">
+       <button class="btn whitethemedbackground modalclosebtn" onclick="closeModal()">X</button>
+        <div class="tablewrapper w-100">
+        <div class="tableflex">
+            <h3>Booking a Table</h3>
+            <p>For Your care we will do everything  advice, repairs and they can maintain. We are the prefered choice.</p>
+            <div class="formgrid"> 
+                <input type="text" class="form-control" placeholder="Your Name">
+                <input type="email" class="form-control"  placeholder="Email Id">
+                <input type="number" class="form-control"  placeholder="Phone Number">
+                <input type="text" class="form-control" placeholder="Password ">
+                <input type="text" class="form-control"  placeholder="Renter Password">
+                <input type="text" class="form-control"  placeholder="OTP">
+            </div>
+             <button class="submit_blackbutton">Submit Now</button>
+        </div>
+    </div>        
+    </div>
+    </div>
+    <div class="spacercontainer"></div>
+
+
+    <div class="menu_heroimg">    </div>
+
+    <h1 class="text-center">"A taste of tradition, crafted for today."</h1>
+
+    <h2 class="text-center m-2"> Our Menu</h2>
+    <h4 class="text-center m-2">Our Restaurant's Food Menu</h4>
+
+    <div class="menugrid">
+        <div class="menu_card">
+        <div class="menuinnerflex">
+            <img src="images/istockphoto-1337466497-612x612.png" alt="menu">
+            <p> Breakfast Platter</p>
+            <p>-$20</p>
+        </div>
+         <div class="menuinnerflex">
+            <img src="images/istockphoto-1453499717-612x612.png" alt="menu">
+            <p>Vegetable Salad </p>
+            <p>-$20</p>
+        </div>
+         <div class="menuinnerflex">
+            <img src="images/istockphoto-1192094401-612x612.png" alt="menu">
+            <p>Butter Pasta</p>
+            <p>-$20</p>
+        </div>
+         <div class="menuinnerflex">
+            <img src="images/istockphoto-1453499717-612x612.png" alt="menu">
+            <p>Kozo Sushi Platter</p>
+            <p>-$20</p>
+        </div>
+        <div class="menuinnerflex">
+            <img src="images/istockphoto-1410130688-612x612.png" alt="menu">
+            <p>Chicken Leg Piece</p>
+            <p>-$30</p>
+        </div>
+         <div class="menuinnerflex">
+            <img src="images/istockphoto-1410130688-612x612.png" alt="menu">
+            <p>Chicken with Rice</p>
+            <p>-$30</p>
+        </div>
+        </div>
+        <div class="menu_card">
+        <div class="menuinnerflex">
+            <img src="images/istockphoto-1337466497-612x612.png" alt="menu">
+            <p> Breakfast Platter</p>
+            <p>-$20</p>
+        </div>
+         <div class="menuinnerflex">
+            <img src="images/istockphoto-1453499717-612x612.png" alt="menu">
+            <p>Vegetable Salad </p>
+            <p>-$20</p>
+        </div>
+         <div class="menuinnerflex">
+            <img src="images/istockphoto-1192094401-612x612.png" alt="menu">
+            <p>Butter Pasta</p>
+            <p>-$20</p>
+        </div>
+         <div class="menuinnerflex">
+            <img src="images/istockphoto-1453499717-612x612.png" alt="menu">
+            <p>Kozo Sushi Platter</p>
+            <p>-$20</p>
+        </div>
+        <div class="menuinnerflex">
+            <img src="images/istockphoto-1410130688-612x612.png" alt="menu">
+            <p>Chicken Leg Piece</p>
+            <p>-$30</p>
+        </div>
+         <div class="menuinnerflex">
+            <img src="images/istockphoto-1410130688-612x612.png" alt="menu">
+            <p>Chicken with Rice</p>
+            <p>-$30</p>
+        </div>
+        </div>
+        <div class="menu_card">
+        <div class="menuinnerflex">
+            <img src="images/istockphoto-1337466497-612x612.png" alt="menu">
+            <p> Breakfast Platter</p>
+            <p>-$20</p>
+        </div>
+         <div class="menuinnerflex">
+            <img src="images/istockphoto-1453499717-612x612.png" alt="menu">
+            <p>Vegetable Salad </p>
+            <p>-$20</p>
+        </div>
+         <div class="menuinnerflex">
+            <img src="images/istockphoto-1192094401-612x612.png" alt="menu">
+            <p>Butter Pasta</p>
+            <p>-$20</p>
+        </div>
+         <div class="menuinnerflex">
+            <img src="images/istockphoto-1453499717-612x612.png" alt="menu">
+            <p>Kozo Sushi Platter</p>
+            <p>-$20</p>
+        </div>
+        <div class="menuinnerflex">
+            <img src="images/istockphoto-1410130688-612x612.png" alt="menu">
+            <p>Chicken Leg Piece</p>
+            <p>-$30</p>
+        </div>
+         <div class="menuinnerflex">
+            <img src="images/istockphoto-1410130688-612x612.png" alt="menu">
+            <p>Chicken with Rice</p>
+            <p>-$30</p>
+        </div>
+        </div>
+    </div>
+
+    <div class="menu_bestsellergrid">
+        <img src="images/istockphoto-1192094401-612x612-removebg-preview 1.png">
+        <div class="text-center">
+            <h2>Best Selling Dishes </h2>
+            <p>Fast food is a popular category of food that emphasizes quick a service and convenience. It typically includes items</p>
+        </div>
+    </div>
+
+
+     <div class="bestselling_grid">
+        <div class="orangebg_foodcard">
+            <img src="images/istockphoto-1218632167-612x612-removebg-preview.png">
+            <h5>⭐⭐⭐⭐⭐</h5>
+            <h4>Chicken Briyani</h4>
+            <h4>$ 5</h4>
+        </div>
+         <div class="orangebg_foodcard">
+            <img src="images/istockphoto-1218632167-612x612-removebg-preview.png">
+            <h5>⭐⭐⭐⭐⭐</h5>
+            <h4>Chicken Briyani</h4>
+            <h4>$ 5</h4>
+        </div>
+         <div class="orangebg_foodcard">
+            <img src="images/istockphoto-1218632167-612x612-removebg-preview.png">
+            <h5>⭐⭐⭐⭐⭐</h5>
+            <h4>Chicken Briyani</h4>
+            <h4>$ 5</h4>
+        </div>
+         <div class="orangebg_foodcard">
+            <img src="images/istockphoto-1218632167-612x612-removebg-preview.png">
+            <h5>⭐⭐⭐⭐⭐</h5>
+            <h4>Chicken Briyani</h4>
+            <h4>$ 5</h4>
+        </div>   
+          <div class="orangebg_foodcard">
+            <img src="images/istockphoto-1218632167-612x612-removebg-preview.png">
+            <h5>⭐⭐⭐⭐⭐</h5>
+            <h4>Chicken Briyani</h4>
+            <h4>$ 5</h4>
+        </div>
+         <div class="orangebg_foodcard">
+            <img src="images/istockphoto-1218632167-612x612-removebg-preview.png">
+            <h5>⭐⭐⭐⭐⭐</h5>
+            <h4>Chicken Briyani</h4>
+            <h4>$ 5</h4>
+        </div>
+         <div class="orangebg_foodcard">
+            <img src="images/istockphoto-1218632167-612x612-removebg-preview.png">
+            <h5>⭐⭐⭐⭐⭐</h5>
+            <h4>Chicken Briyani</h4>
+            <h4>$ 5</h4>
+        </div>
+         <div class="orangebg_foodcard">
+            <img src="images/istockphoto-1218632167-612x612-removebg-preview.png">
+            <h5>⭐⭐⭐⭐⭐</h5>
+            <h4>Chicken Briyani</h4>
+            <h4>$ 5</h4>
+        </div>          
+    </div>
+
+
+    <div class="offerDetailsContainer">
+        <div class="offerImage">
+            <img src="images/Group 329 (1).png" class="offerstar">
+            <img src="images/pexels-pedrofurtadoo-30500742-removebg-preview 2.png" alt="burger" class="offerImage_img">
+           
+        </div>
+        <div class="text-center">
+            <h3 class="m-3">Top 5 Tips for Booking the Perfect Table</h3>
+            <p class="m-3">Reserve with confidence—learn when, where, 
+                and how to snag the best seats in town. </p>
+        </div>
+    </div>
+
+
+
+ 
+
+
+    <div class="ms-5 offerDetailsContainer ">
+        <div class="whydinewrapperflex">
+            <div  class="whydineinnerflex">
+            <h2>Why Online Reservations Save You Time and Hassle</h2>
+            <p> Skip the wait and get straight to your meal—online bookings 
+                make dining seamless.</p>
+            <p>Celebrate Special Moments with Reserved Dining</p>
+            <p>From birthdays to date nights, a reserved table sets the 
+                stage for unforgettable memories. </p>
+            <p> How to Choose the Right Restaurant for Any Occasion</p>
+            <p> Whether it's casual or classy, find the perfect spot with 
+                our smart reservation tools. </p>
+            </div>
+        </div>
+        <div>
+            <img src="images/istockphoto-1842816062-612x612-removebg-preview 1.png" class="offerDetailsContainer_img">
+        </div>
+    </div>
+
+
+    <div class="testimonial-container">
+        <h2>Clients Testimonial</h2>
+        <h5>Satisfying hunger one bite at a time</h5>
+        <img src="images/istockphoto-1318692291-612x612.png" alt="customer" class="customer_image">
+
+        <p>"Dineslot has completely transformed my dining experience. The reservation process is quick and seamless, and I love how easy it is to discover top restaurants in my area. It’s a must-have for food lovers who want convenience without compromising on quality."</p>
+        <h4>Aswin Jacob</h4>
+        <p>Happy Customer</p>
+    </div>
+
+
+
+    <footer>
+        <div class="footerlogo">
+            <img src="images/logo.png">
+            <div>
+                <h2>Dineslot</h2>
+                <p>2025 Dineslot Limited</p>
+            </div>
+        </div>
+        <div class="footer_gridcontainer">
+            <div class="footerlinks">
+                <h4>Company</h4>
+                <a href="#">About US</a>
+                <a href="#">Dineslot Corporate</a>
+                <a href="#">Careers</a>
+                <a href="#">Team</a>
+            </div>
+            <div  class="footerlinks">
+                <h4>Contact US</h4>
+                <a href="#">Help & Support</a>
+                <a href="#">Partner with us</a>
+                <a href="#">Ride with us</a>
+            </div>
+            <div  class="footerlinks">
+                <h4>Available In</h4>
+                <a href="#">Coimbatore</a>
+                <a href="#">Benagaluru</a>
+                <a href="#">Chennai</a>
+                <a href="#">Kolkata</a>
+            </div>
+            <div  class="footerlinks">
+                <h4>Legal</h4>
+                <a href="#">Terms & Conditions</a>
+                <a href="#">Cookie Policy</a>
+                <a href="#">Privacy Policy</a>
+            </div>
+        </div>
+        
+        <div class="appstore_gridcontainer">
+            <h4>For better experience , download the app now</h4>
+            <div class="d-flex gap-1">
+                <a href="https://play.google.com/store/games?hl=en" target="_blank" ><img class="socialicon" src="images/Group 193.png" alt="Playstore"></a>
+                <a href="https://www.apple.com/in/app-store/" target="_blank"><img class="socialicon" src="images/Group 194.png" alt="App Store"></a>
+            </div>
+           
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
